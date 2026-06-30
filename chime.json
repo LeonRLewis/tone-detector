@@ -1,0 +1,10 @@
+{
+  "name": "chime",
+  "tones": [
+    {"freq_hz": 2240.0, "min_duration_ms": 200, "tolerance_pct": 7.0},
+    {"freq_hz": 1860.0, "min_duration_ms": 175, "tolerance_pct": 7.0},
+    {"freq_hz": 2000.0, "min_duration_ms": 100, "tolerance_pct": 7.0},
+    {"freq_hz": 2240.0, "min_duration_ms": 100, "tolerance_pct": 7.0}
+  ],
+  "max_gap_ms": 1000
+}
